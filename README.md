@@ -1,0 +1,1 @@
+Publish: create a public repository named sawyerabennett.github.io. Upload index.html, headshot.jpg, certificate.jpg and certificate.pdf to the root of main. In Settings > Pages, select Deploy from a branch, main, / (root), Save.
